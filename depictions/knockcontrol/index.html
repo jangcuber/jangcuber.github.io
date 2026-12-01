@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="화면을 두 번 탭해 깨우거나 잠그고, 잠금 해제 시 스와이프를 생략하는 iOS 트윅">
+  <title>KnockControl · jangcuber Repo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --background: light-dark(#f4f7fc, #0a1221);
+      --ink: light-dark(#132544, #eff5ff);
+      --secondary: light-dark(#475c79, #bac9df);
+      --rule: light-dark(#dce5f2, #263a55);
+      --accent: light-dark(#1355cf, #a2c4ff);
+      --tile: light-dark(#dceaff, #152d56);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--ink); }
+    main { width: min(42rem, calc(100% - 2rem)); margin: 0 auto; padding: 2rem 0 3rem; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    .title { display: flex; align-items: center; gap: 1rem; margin: 1.4rem 0; }
+    .icon { display: grid; place-items: center; flex: 0 0 3.5rem; height: 3.5rem; border-radius: .8rem; background: var(--tile); color: var(--accent); font-weight: 750; }
+    h1 { margin: 0; font-size: clamp(1.65rem, 7.5vw, 2.4rem); letter-spacing: -.04em; }
+    h2 { margin: 1.4rem 0 .4rem; font-size: 1.2rem; }
+    p, li { color: var(--secondary); line-height: 1.6; }
+    .title p, section p { margin: .25rem 0 0; }
+    ul { margin: .25rem 0 0; padding-inline-start: 1.35rem; }
+    footer { margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/">← 트윅 목록</a>
+    <header class="title">
+      <span class="icon" aria-hidden="true">KC</span>
+      <div>
+        <h1>KnockControl</h1>
+        <p>화면을 두 번 탭해 깨우거나 잠그는 iOS 트윅</p>
+      </div>
+    </header>
+    <section aria-labelledby="features">
+      <h2 id="features">주요 기능</h2>
+      <ul>
+        <li>화면을 두 번 탭해 깨우거나 잠그기</li>
+        <li>잠금 해제 후 위로 쓸어 올리는 동작을 생략하고 홈 화면으로 이동</li>
+        <li>세 번 탭해 잠그기와 잠금 시 햅틱 피드백</li>
+      </ul>
+    </section>
+    <section aria-labelledby="compatibility">
+      <h2 id="compatibility">호환성</h2>
+      <p>Rootless 탈옥용으로, iOS 15–18에서 확인됐습니다.</p>
+    </section>
+    <section aria-labelledby="credits">
+      <h2 id="credits">크레딧</h2>
+      <p>개발 jangcuber<br>기반 트윅 Luca Geek (@CydiaGeek)의 DoubleTapToLock</p>
+    </section>
+    <footer><a href="https://github.com/jangcuber/KnockControl">GitHub에서 소스 코드 보기 ↗</a></footer>
+  </main>
+</body>
+</html>
