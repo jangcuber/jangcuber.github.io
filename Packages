@@ -163,6 +163,10 @@ Icon: https://jangcuber.github.io/depictions/t9dialer/assets/icon.png
 SileoDepiction: https://jangcuber.github.io/depictions/t9dialer/native.json
 
 Package: io.github.kakaotalkcustomizer
+Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
+Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
+Depiction: https://jangcuber.github.io/depictions/hidetalk/
+SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json
 Version: 0.10.0
 Architecture: iphoneos-arm64e
 Maintainer: KakaoTalk Customizer contributors
@@ -179,6 +183,10 @@ Author: KakaoTalk Customizer contributors
 Name: hidetalk
 
 Package: io.github.kakaotalkcustomizer
+Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
+Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
+Depiction: https://jangcuber.github.io/depictions/hidetalk/
+SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json
 Version: 0.10.0
 Architecture: iphoneos-arm64
 Maintainer: KakaoTalk Customizer contributors
@@ -195,6 +203,10 @@ Author: KakaoTalk Customizer contributors
 Name: hidetalk
 
 Package: io.github.kakaotalkcustomizer
+Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
+Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
+Depiction: https://jangcuber.github.io/depictions/hidetalk/
+SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json
 Version: 0.10.1
 Architecture: iphoneos-arm64e
 Maintainer: KakaoTalk Customizer contributors
@@ -211,6 +223,10 @@ Author: KakaoTalk Customizer contributors
 Name: hidetalk
 
 Package: io.github.kakaotalkcustomizer
+Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
+Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
+Depiction: https://jangcuber.github.io/depictions/hidetalk/
+SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json
 Version: 0.10.1
 Architecture: iphoneos-arm64
 Maintainer: KakaoTalk Customizer contributors

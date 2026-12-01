@@ -1,0 +1,67 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg",
+  "tintColor": "#AD7600",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "상세 정보",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "카카오톡 화면과 채팅 옵션"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "hidetalk은 iOS 카카오톡의 광고·탭 표시와 채팅 관련 옵션을 설정할 수 있는 트윅입니다.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "주요 기능"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 주요 화면 광고 및 하단 탭 숨기기\n- 읽음 상태와 입력 중 표시 설정\n- 삭제된 메시지 보기와 수정 이력 표시",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "호환성"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "현재 공개판",
+          "text": "0.10.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "카카오톡",
+          "text": "26.10.0까지의 지원 빌드"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "탈옥 환경",
+          "text": "Rootless · RootHide"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "카카오톡 26.10.0의 지원 빌드는 `2026.11.16.1`입니다. 사용할 수 있는 기능은 앱 빌드에 따라 달라집니다.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "변경 사항",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 0.10.1\n\n- iOS 16에서 광고 숨기기가 켜진 상태로 카카오톡 실행 시 종료되는 문제를 수정했습니다.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

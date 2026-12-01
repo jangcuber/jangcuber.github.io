@@ -51,6 +51,7 @@ trap 'exit 143' TERM
 awk '
     $1 == "Package:" {
         panorama = ($2 == "com.jangcuber.panoramapages")
+        hidetalk = ($2 == "io.github.kakaotalkcustomizer")
         mineland = ($2 == "com.34306.mineland")
         pinanim = ($2 == "net.sourceloc.pinanim")
         lsseconds = ($2 == "com.cm90.lsseconds")
@@ -71,6 +72,15 @@ awk '
         t9dialer_icon = 0
         t9dialer_sileo_depiction = 0
     }
+    hidetalk && $1 == "Package:" {
+        print
+        print "Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png"
+        print "Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg"
+        print "Depiction: https://jangcuber.github.io/depictions/hidetalk/"
+        print "SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json"
+        next
+    }
+    hidetalk && tolower($1) ~ /^(icon|header|depiction|sileodepiction):$/ { next }
     panorama && $1 == "Homepage:" {
         print "Homepage: https://github.com/jangcuber/panoramapages"
         next
