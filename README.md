@@ -46,6 +46,10 @@ The generator rebuilds the flat APT indexes. It intentionally omits
   contact search, Korean keypad labels, and speed dial for the Phone app.
   Tested on iOS 16–18 and on iOS 26.6.2 and 27.1 in vPhone RootHide.
 
+- KakaoTalk Customizer Legacy — the pre-v2 tweak for supported KakaoTalk
+  builds through 26.10.0. Features vary by app build. The 26.10.0 profile
+  is for build `2026.11.16.1`. [RootHide package](debs/io.github.kakaotalkcustomizer_0.9.13~26100.1_iphoneos-arm64e.deb).
+
 ## License
 
 Repository tooling and web assets are available under the [MIT License](LICENSE).

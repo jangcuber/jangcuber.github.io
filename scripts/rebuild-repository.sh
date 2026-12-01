@@ -66,6 +66,8 @@ awk '
         lsseconds_depiction = 0
         lsseconds_sileo_depiction = 0
         t9dialer = ($2 == "dev.eskimo.t9dialer")
+        kakao_package = ($2 == "io.github.kakaotalkcustomizer")
+        kakao_legacy = 0
         t9dialer_homepage = 0
         t9dialer_depiction = 0
         t9dialer_icon = 0
@@ -189,6 +191,13 @@ awk '
             print "SileoDepiction: https://jangcuber.github.io/depictions/lsseconds/native.json"
         print
         lsseconds = 0
+        next
+    }
+    kakao_package && $1 == "Version:" {
+        kakao_legacy = ($2 == "0.9.13~26100.1")
+    }
+    kakao_legacy && $1 == "Description:" {
+        print "Description: Pre-v2 KakaoTalk Customizer for supported KakaoTalk builds through 26.10.0."
         next
     }
     t9dialer && $1 == "Description:" {
