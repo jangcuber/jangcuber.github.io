@@ -1,35 +1,128 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1678ff">
+  <meta name="description" content="jangcuber의 iOS 탈옥 트윅과 Sileo 레포">
+  <meta name="theme-color" content="#f4f7fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a1221" media="(prefers-color-scheme: dark)">
   <title>jangcuber Repo</title>
   <style>
-    :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #07101f; color: #f7f9ff; }
-    main { width: min(38rem, calc(100% - 2rem)); padding: 2rem 0; text-align: center; }
-    .header { width: 100%; border-radius: 1.25rem; box-shadow: 0 1.2rem 3rem #0008; }
-    .icon { width: 5.5rem; height: 5.5rem; margin-top: -3rem; border-radius: 1.25rem; box-shadow: 0 .7rem 1.5rem #0009; }
-    h1 { margin: .8rem 0 .35rem; }
-    p { color: #bdc8dc; line-height: 1.55; }
-    a.button { display: inline-block; margin: .5rem .2rem 0; padding: .85rem 1.2rem; border-radius: 999px; background: #1678ff; color: white; font-weight: 700; text-decoration: none; }
-    a.button.secondary { background: #253554; }
-    code { word-break: break-all; color: #dce6f8; }
+    :root { color-scheme: light dark; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #f4f7fc; background: light-dark(#f4f7fc, #0a1221); }
+    .jc-site {
+      color-scheme: light dark;
+      --jc-bg: light-dark(#f4f7fc, #0a1221);
+      --jc-panel: light-dark(#fff, #101b2d);
+      --jc-ink: light-dark(#132544, #eff5ff);
+      --jc-secondary: light-dark(#475c79, #bac9df);
+      --jc-credit: light-dark(#536783, #a0b2cc);
+      --jc-rule: light-dark(#dce5f2, #263a55);
+      --jc-accent: light-dark(#1355cf, #a2c4ff);
+      --jc-light: light-dark(#dceaff, #152d56);
+      --jc-button: light-dark(#1858c8, #79abff);
+      --jc-button-ink: light-dark(#fff, #0b2043);
+      width: min(100%, 1024px); margin-inline: auto;
+      background: var(--jc-bg); color: var(--jc-ink);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      container-type: inline-size;
+    }
+    .jc-header, .jc-catalog { padding-inline: clamp(16px, 4.3cqi, 46px); }
+    .jc-header {
+      display: flex; align-items: end; justify-content: space-between; gap: 22px;
+      padding-block: clamp(28px, 5.8cqi, 60px); border-bottom: 1px solid var(--jc-rule);
+      background: radial-gradient(ellipse at 86% -45%, var(--jc-light) 0%, transparent 73%), var(--jc-bg);
+    }
+    .jc-header h1 { margin: 0 0 10px; color: var(--jc-ink); font-size: clamp(29px, 5.6cqi, 55px); font-weight: 750; line-height: 1.03; letter-spacing: -.047em; }
+    .jc-header p { margin: 0; color: var(--jc-secondary); font-size: 15px; line-height: 1.5; }
+    .jc-source { display: grid; justify-items: center; gap: 8px; flex-shrink: 0; }
+    .jc-source > span { color: var(--jc-credit); font-size: 12px; }
+    .jc-sileo { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 9px; padding: 9px 15px; border-radius: 10px; background: var(--jc-button); color: var(--jc-button-ink); font-weight: 700; text-decoration: none; font-size: 14px; white-space: nowrap; }
+    .jc-catalog { padding-block: 23px 38px; }
+    .jc-catalog h2 { margin: 0 0 15px; color: var(--jc-ink); font-size: 19px; font-weight: 700; }
+    .jc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 13px; }
+    .jc-tweak { min-width: 0; min-height: 170px; display: flex; flex-direction: column; align-items: flex-start; padding: 15px 16px; background: var(--jc-panel); border: 1px solid var(--jc-rule); border-radius: 13px; }
+    .jc-icon { width: 44px; height: 44px; flex: none; margin-bottom: 10px; object-fit: cover; border-radius: 10px; }
+    .jc-monogram { display: grid; place-items: center; color: var(--jc-accent); background: var(--jc-light); font-size: 15px; font-weight: 750; }
+    .jc-tweak h3 { margin: 0 0 5px; color: var(--jc-ink); font-size: 17px; font-weight: 720; line-height: 1.25; overflow-wrap: anywhere; }
+    .jc-tweak h3 a { color: inherit; text-decoration: none; }
+    .jc-tweak h3 a:hover { color: var(--jc-accent); text-decoration: underline; }
+    .jc-tweak h3 span { color: var(--jc-accent); font-size: 13px; white-space: nowrap; }
+    .jc-description { margin: 0 0 11px; color: var(--jc-secondary); font-size: 13px; line-height: 1.45; }
+    .jc-credit { width: 100%; margin: auto 0 0; border-top: 1px solid var(--jc-rule); padding-top: 8px; color: var(--jc-credit); font-size: 12px; line-height: 1.48; overflow-wrap: anywhere; }
+    .jc-contact { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; color: var(--jc-accent); font-size: 12px; font-weight: 650; line-height: 1.45; text-underline-offset: .18em; }
+    @container (max-width: 690px) {
+      .jc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @container (max-width: 480px) {
+      .jc-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
+      .jc-header { align-items: flex-start; flex-direction: column; }
+      .jc-source { justify-items: start; }
+      .jc-tweak { min-height: 0; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <img class="header" src="/depictions/panoramapages/assets/header.png" alt="PanoramaPages artwork">
-    <img class="icon" src="/depictions/panoramapages/assets/icon.png" alt="jangcuber Repo icon">
-    <h1>jangcuber Repo</h1>
-    <p>Jailbreak tweaks for Sileo, including T9Dialer, LSSeconds, PinAnim, PanoramaPages, and mineland.</p>
-    <a class="button" href="sileo://source/https://jangcuber.github.io/">Add to Sileo</a>
-    <a class="button secondary" href="/debs/dev.eskimo.t9dialer_2.3.6_iphoneos-arm64.deb">Download T9Dialer</a>
-    <a class="button secondary" href="/debs/com.cm90.lsseconds_0.0.4_iphoneos-arm64e.deb">LSSeconds RootHide</a>
-    <a class="button secondary" href="/debs/com.cm90.lsseconds_0.0.4_iphoneos-arm64.deb">LSSeconds rootless</a>
-    <a class="button secondary" href="/debs/net.sourceloc.pinanim_3.0.1_iphoneos-arm64.deb">Download PinAnim</a>
-    <p><code>https://jangcuber.github.io/</code></p>
+  <main class="jc-site" lang="ko" aria-labelledby="jc-home-title">
+    <header class="jc-header">
+      <div>
+        <h1 id="jc-home-title">jangcuber Repo</h1>
+        <p>iOS 탈옥 트윅을 한곳에서.</p>
+      </div>
+      <div class="jc-source">
+        <a class="jc-sileo" href="sileo://source/https://jangcuber.github.io/">Sileo에 추가 <span aria-hidden="true">↗</span></a>
+        <span>jangcuber.github.io</span>
+      </div>
+    </header>
+    <section class="jc-catalog" aria-labelledby="jc-catalog-title">
+      <h2 id="jc-catalog-title">트윅</h2>
+      <div class="jc-grid">
+        <article class="jc-tweak">
+          <img class="jc-icon" src="/depictions/panoramapages/assets/icon.png" alt="" width="44" height="44">
+          <h3><a href="/depictions/panoramapages/">PanoramaPages <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">홈 화면 여러 페이지에 이어지는 파노라마 배경</p>
+          <p class="jc-credit">개발 jangcuber</p>
+        </article>
+        <article class="jc-tweak">
+          <img class="jc-icon" src="/depictions/hidetalk/assets/icon.png" alt="" width="44" height="44">
+          <h3><a href="/depictions/hidetalk/">hidetalk <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">카카오톡 화면과 채팅 옵션 설정</p>
+          <p class="jc-credit">KakaoTalk Customizer contributors</p>
+          <a class="jc-contact" href="https://pf.kakao.com/_xjxnJeX" target="_blank" rel="noopener noreferrer">카카오톡 문의 채널 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="jc-tweak">
+          <img class="jc-icon" src="/depictions/t9dialer/assets/icon.png" alt="" width="44" height="44">
+          <h3><a href="/depictions/t9dialer/">T9Dialer <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">전화 키패드의 한글 초성 검색과 단축 다이얼</p>
+          <p class="jc-credit">원작 Jordan Koch<br>기능 복원 및 확장 jangcuber</p>
+        </article>
+        <article class="jc-tweak">
+          <span class="jc-icon jc-monogram" aria-hidden="true">KC</span>
+          <h3><a href="https://github.com/jangcuber/KnockControl" target="_blank" rel="noopener noreferrer">KnockControl <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">두 번 탭해 화면을 켜거나 잠그고, 잠금 해제 시 스와이프 생략</p>
+          <p class="jc-credit">개발 jangcuber<br>기반 트윅 Luca Geek의 DoubleTapToLock</p>
+        </article>
+        <article class="jc-tweak">
+          <span class="jc-icon jc-monogram" aria-hidden="true">LS</span>
+          <h3><a href="/depictions/lsseconds/">LSSeconds <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">잠금 화면과 상태 표시줄 시계에 초 표시</p>
+          <p class="jc-credit">원작 @CrazyMind90<br>iOS 17–18 대응 jangcuber</p>
+        </article>
+        <article class="jc-tweak">
+          <img class="jc-icon" src="/depictions/mineland/assets/icon.png" alt="" width="44" height="44">
+          <h3><a href="/depictions/mineland/">mineland <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">다이내믹 아일랜드 위치 조정</p>
+          <p class="jc-credit">원 프로젝트 34306<br>위치 조정 코드 KhanhDuyTran<br>포크 jangcuber</p>
+        </article>
+        <article class="jc-tweak">
+          <img class="jc-icon" src="/depictions/pinanim/assets/icon.png" alt="" width="44" height="44">
+          <h3><a href="/depictions/pinanim/">PinAnim <span aria-hidden="true">↗</span></a></h3>
+          <p class="jc-description">잠금 화면 암호 입력 점에 애니메이션 추가</p>
+          <p class="jc-credit">원작 sourcelocation<br>호환성 업데이트 jangcuber</p>
+        </article>
+      </div>
+    </section>
   </main>
 </body>
 </html>
