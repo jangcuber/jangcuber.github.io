@@ -47,9 +47,10 @@ The generator rebuilds the flat APT indexes. It intentionally omits
   Tested on iOS 16–18 and on iOS 26.6.2 and 27.1 in vPhone RootHide.
 
 - hidetalk — the pre-v2 tweak for supported KakaoTalk builds through 26.10.0.
-  Features vary by app build. The 26.10.0 profile is for build `2026.11.16.1`.
-  [Rootless package](debs/hidetalk_0.10.0_iphoneos-arm64.deb) ·
-  [RootHide package](debs/hidetalk_0.10.0_iphoneos-arm64e.deb).
+  Version 0.10.1 fixes a launch crash on iOS 16 with ad hiding enabled.
+  The 26.10.0 profile is for build `2026.11.16.1`. Features vary by app build.
+  [Rootless package](debs/hidetalk_0.10.1_iphoneos-arm64.deb) ·
+  [RootHide package](debs/hidetalk_0.10.1_iphoneos-arm64e.deb).
 
 ## License
 
