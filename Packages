@@ -178,6 +178,22 @@ Description: Pre-v2 KakaoTalk tweak for supported KakaoTalk builds through 26.10
 Author: KakaoTalk Customizer contributors
 Name: hidetalk
 
+Package: io.github.kakaotalkcustomizer
+Version: 0.10.0
+Architecture: iphoneos-arm64
+Maintainer: KakaoTalk Customizer contributors
+Installed-Size: 4576
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/hidetalk_0.10.0_iphoneos-arm64.deb
+Size: 1082098
+MD5sum: 1a3b988ab1940776457fcaf241b1f9ff
+SHA1: 48303ba0e2ca4af387bf47ba19c4a787e00a53a7
+SHA256: e1459959c8164153073743bffd913c91ea7a9d41f07285af43a57f8dfc88540c
+Section: Tweaks
+Description: Pre-v2 KakaoTalk tweak for supported KakaoTalk builds through 26.10.0.
+Author: KakaoTalk Customizer contributors
+Name: hidetalk
+
 Package: net.sourceloc.pinanim
 Version: 3.0.1
 Architecture: iphoneos-arm64

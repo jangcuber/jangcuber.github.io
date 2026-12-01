@@ -48,6 +48,7 @@ The generator rebuilds the flat APT indexes. It intentionally omits
 
 - hidetalk — the pre-v2 tweak for supported KakaoTalk builds through 26.10.0.
   Features vary by app build. The 26.10.0 profile is for build `2026.11.16.1`.
+  [Rootless package](debs/hidetalk_0.10.0_iphoneos-arm64.deb) ·
   [RootHide package](debs/hidetalk_0.10.0_iphoneos-arm64e.deb).
 
 ## License
