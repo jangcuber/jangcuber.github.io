@@ -163,20 +163,20 @@ Icon: https://jangcuber.github.io/depictions/t9dialer/assets/icon.png
 SileoDepiction: https://jangcuber.github.io/depictions/t9dialer/native.json
 
 Package: io.github.kakaotalkcustomizer
-Version: 0.9.13~26100.1
+Version: 0.10.0
 Architecture: iphoneos-arm64e
 Maintainer: KakaoTalk Customizer contributors
 Installed-Size: 4576
 Depends: firmware (>= 16.0), mobilesubstrate
-Filename: debs/io.github.kakaotalkcustomizer_0.9.13~26100.1_iphoneos-arm64e.deb
-Size: 1085678
-MD5sum: 73c8d9882c5def3123e9a11157f6359c
-SHA1: aaabf5bbdbbb8ff4b411cd842853cf306edb4871
-SHA256: 56af5b10a2f983f3f7d6808292b71ed5217b8d82198b83d730b1b89169737320
+Filename: debs/hidetalk_0.10.0_iphoneos-arm64e.deb
+Size: 1081864
+MD5sum: e2a2d8efe67690fe95b29c6a097a3589
+SHA1: 2fb46562f577ee3f023fadfd58be87e1d72dfad9
+SHA256: 8e5d037dbb9137c64170fe89f0b50fd3856bb68a51e74a752aa604374f3ef30e
 Section: Tweaks
-Description: Pre-v2 KakaoTalk Customizer for supported KakaoTalk builds through 26.10.0.
+Description: Pre-v2 KakaoTalk tweak for supported KakaoTalk builds through 26.10.0.
 Author: KakaoTalk Customizer contributors
-Name: KakaoTalk Customizer
+Name: hidetalk
 
 Package: net.sourceloc.pinanim
 Version: 3.0.1
