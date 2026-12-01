@@ -6,24 +6,24 @@ Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
 Description: jangcuber jailbreak tweak repository
-Date: Tue, 01 Dec 2026 12:27:49 +0000
+Date: Tue, 01 Dec 2026 14:42:23 +0000
 MD5Sum:
- 80ed787f44481736366ee6a7fdcc75d2            11062 Packages
- fe2219578d60f2efb7aa0be8b092a0f9             2687 Packages.gz
- 73c780dddc26635f646deea5cd5cebdd             2881 Packages.bz2
- 46e603823f911f210103ffe2ff9db6ce             2584 Packages.xz
+ 9ecc2427209030c2f7677d648ab5cc7a            12782 Packages
+ f1fc0a883db52ff8aa190831643d4ea3             2906 Packages.gz
+ 52b83594493413988d5b942bb4353f5d             3085 Packages.bz2
+ e8f7fcbe589deb6c1d6e16ee43644613             2760 Packages.xz
 SHA1:
- e5806afc13be0ddcc9532630ef1ff7401caacab6            11062 Packages
- fedfcfdbb406729aa6cd9f4d998c38596ff7dcb3             2687 Packages.gz
- e87db213e3a2e775fd373b4d67d5f59f40e2bdc1             2881 Packages.bz2
- 1126100d889e9753e80f7709ec94de315c5c5ab2             2584 Packages.xz
+ 463e061372699b9c0f40a3af7f20d27773c630cd            12782 Packages
+ 4dbcc501721e83d7933f8e6db6ca2cfb30a75393             2906 Packages.gz
+ 18dbb65ec318424c63787b1f02e4594a91fab6a1             3085 Packages.bz2
+ eb24f8c5b73ecd4f68dfc18c8a936dd482e43f79             2760 Packages.xz
 SHA256:
- 62ddf3a7c8dbe119e86a68b898b8e88d693e4e3d2038060a724c2cb49b3b8b2a            11062 Packages
- 1b48b49a3712d6f45aea1497a04b6229215d7a7d9b0548145a9c6ed13df3ad6e             2687 Packages.gz
- ca42e5322d56a865c2211b0dcf4edb38b5b8bd378a3e5da0ea9c2d2e0ad6800b             2881 Packages.bz2
- 09c247b8fe1499f5b3361b44d167704277f2ea8fdf169ad0cf753fd0d49f4b31             2584 Packages.xz
+ ed284724f52a77cdb3cb30cc6f7e3d1adb9482192e35f21d0d612788d08ff482            12782 Packages
+ b3b9647c2e147b986869d3cea84e4b5157ac2b9ce381fcd90ef50590e6eaadf7             2906 Packages.gz
+ 33baf1e9125e608894721eb56e8c23d3ba74d21313240f624645e55afae835db             3085 Packages.bz2
+ 15c6f693324a96304970c0b159973e036e8becf909ccdc94b74aff58cef79f81             2760 Packages.xz
 SHA512:
- e8a480d125d73c824a608973d1f4068128cc90f0fcbbf117b352a6545e69cc6fa6c54621b698596200f2072db9dc06ce3dc61b92817d4f772d10e23b528507d1            11062 Packages
- 180f1482393de50d8f308714779e7347b058639a0698e28d0a4f740695f2c4753dc7356e08a5e11bf4f65412bb339828cd677b9f43164aeccad25620c6c6ed6d             2687 Packages.gz
- e128867595ae272522ddbc9838c37e302a2eda632838a4e70ed5735529cda8fcc4d4399ea3eaa4b1f73ca8c1e8c97bd4fcf819c09bd76dd6b3eb18e48fdf7ad1             2881 Packages.bz2
- d4188e0ba5474a1a90cc1563aebe1592616eb984cb6053ddce8cb4bfc4005a88998dcc54536d2e1e1f9962da26b10a9dc5299c8ca964f8f417deb74402c6a235             2584 Packages.xz
+ 8b9acd74272e1a9b4c770432a09d633ef6cefb1fa7b79991c42311404e8e74b15933a0a0356a6d6c8941a48e4615e16f1aed0c6117ff2848e4d8026b269288e0            12782 Packages
+ f087f9d95635d7d35b2f3dc77dc356d792ba3438cb28db1414bf8ca82c99b806f4ea2e475ea26c71e81423427d3feef25d223c4835878e2eaf12e56eebbe6ca1             2906 Packages.gz
+ 507cd2ae79d2629636a46561f6e7dcffc48e3e9b088fd4191ef39d2e44a1b1863934e0a53e6c49039dff0890674a94c8475b1326a75d3275a11752d9a58d1769             3085 Packages.bz2
+ d60c61824f1e33a8916f00006036a51c93d9bbe6a68634478cee2c2812a03324c3670d36e31d780e06028d4dc13d0c8afe7fdcbb2c78800fc2e776a2880792bc             2760 Packages.xz
