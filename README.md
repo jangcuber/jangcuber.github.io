@@ -46,12 +46,14 @@ The generator rebuilds the flat APT indexes. It intentionally omits
   contact search, Korean keypad labels, and speed dial for the Phone app.
   Tested on iOS 16–18 and on iOS 26.6.2 and 27.1 in vPhone RootHide.
 
-- [hidetalk](https://jangcuber.github.io/depictions/hidetalk/) — the pre-v2 tweak
-  for supported KakaoTalk builds through 26.10.0.
-  Version 0.10.2 adds a hidetalk banner to the tweak settings screen.
-  The 26.10.0 profile is for build `2026.11.16.1`. Features vary by app build.
-  [Rootless package](debs/hidetalk_0.10.2_iphoneos-arm64.deb) ·
-  [RootHide package](debs/hidetalk_0.10.2_iphoneos-arm64e.deb).
+- [hidetalk](https://jangcuber.github.io/depictions/hidetalk/) — choose a build
+  for your KakaoTalk version. Both releases use the same package identifier.
+  - **Legacy 0.10.2**, for supported KakaoTalk builds through 26.10.0.
+    [Rootless](debs/hidetalk_0.10.2_iphoneos-arm64.deb) ·
+    [RootHide](debs/hidetalk_0.10.2_iphoneos-arm64e.deb).
+  - **V2 0.9.24~v2.0**, for KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2,
+    and 26.10.3. [Rootless](debs/hidetalk_0.9.24~v2.0_iphoneos-arm64.deb) ·
+    [RootHide](debs/hidetalk_0.9.24~v2.0_iphoneos-arm64e.deb).
 
 ## License
 
