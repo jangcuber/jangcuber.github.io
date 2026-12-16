@@ -51,9 +51,9 @@ The generator rebuilds the flat APT indexes. It intentionally omits
   - **Legacy 0.10.2**, for supported KakaoTalk builds through 26.10.0.
     [Rootless](debs/hidetalk_0.10.2_iphoneos-arm64.deb) ·
     [RootHide](debs/hidetalk_0.10.2_iphoneos-arm64e.deb).
-  - **V2 0.9.24~v2.0**, for KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2,
-    and 26.10.3. [Rootless](debs/hidetalk-v2_0.9.24~v2.0_iphoneos-arm64.deb) ·
-    [RootHide](debs/hidetalk-v2_0.9.24~v2.0_iphoneos-arm64e.deb).
+  - **V2 0.9.25~v2.0**, for KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2,
+    26.10.3, and 26.11.0. [Rootless](debs/hidetalk-v2_0.9.25~v2.0_iphoneos-arm64.deb) ·
+    [RootHide](debs/hidetalk-v2_0.9.25~v2.0_iphoneos-arm64e.deb).
 
 ## License
 
