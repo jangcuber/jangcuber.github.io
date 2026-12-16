@@ -35,8 +35,7 @@ for static_repo_file in "${static_repo_files[@]}"; do
         die "missing repository file '${repo_root}/${static_repo_file}'"
 done
 
-# Keep the original shared-ID v2 download URLs available outside the index.
-package_count_on_disk="$(find "$debs_dir" -type f -name '*.deb' ! -name 'hidetalk_0.9.24~v2.0_iphoneos-*.deb' | wc -l | tr -d '[:space:]')"
+package_count_on_disk="$(find "$debs_dir" -type f -name '*.deb' | wc -l | tr -d '[:space:]')"
 [[ "$package_count_on_disk" -gt 0 ]] || die 'no .deb packages were found'
 
 staging_dir="$(mktemp -d "${repo_root}/.repo-staging.XXXXXX")"
@@ -46,9 +45,7 @@ trap 'exit 143' TERM
 
 (
     cd -- "$repo_root"
-    dpkg-scanpackages -m debs | awk -v RS='' -v ORS='\n\n' '
-        !/Filename: debs\/hidetalk_0[.]9[.]24~v2[.]0_iphoneos-[^[:space:]]+[.]deb/
-    ' > "${staging_dir}/Packages.raw"
+    dpkg-scanpackages -m debs > "${staging_dir}/Packages.raw"
 )
 
 awk '
