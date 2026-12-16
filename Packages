@@ -20,16 +20,16 @@ Icon: https://jangcuber.github.io/depictions/mineland/assets/icon.png
 SileoDepiction: https://jangcuber.github.io/depictions/mineland/native.json
 
 Package: com.cm90.lsseconds
-Version: 0.0.4
-Architecture: iphoneos-arm64e
+Version: 0.0.5
+Architecture: iphoneos-arm64
 Maintainer: @CrazyMind90
 Installed-Size: 380
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.cm90.lsseconds_0.0.4_iphoneos-arm64e.deb
-Size: 20888
-MD5sum: 0c7af978ff93d8e493c6d40dbe5d664e
-SHA1: d4e00cb9cd2a8587e4e4da0a71b08504f77bff27
-SHA256: 952513df52ba1bcba8fbe223006331e175247eda68b6eb4c593544bdcf1fb2ea
+Filename: debs/com.cm90.lsseconds_0.0.5_iphoneos-arm64.deb
+Size: 23204
+MD5sum: 2eabe50d1d0af52e1f64d37593f57f33
+SHA1: 508b8cb28c07a92c37dead6c9334ae4f761bfba3
+SHA256: 83df0e71cd2596fce5792e6086842e138990bec3cfbd91240c52c8fdab076b64
 Section: Tweaks
 Description: Show seconds on the lock-screen clock and status-bar time on supported iOS versions.
 Author: @CrazyMind90
@@ -40,15 +40,15 @@ SileoDepiction: https://jangcuber.github.io/depictions/lsseconds/native.json
 
 Package: com.cm90.lsseconds
 Version: 0.0.5
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: @CrazyMind90
 Installed-Size: 380
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.cm90.lsseconds_0.0.5_iphoneos-arm64.deb
-Size: 23592
-MD5sum: 9877bcea498f3c6895ef116b72508339
-SHA1: 138c4d871a3e4ee8e59ca5412c2da580eb24c198
-SHA256: 25dfd17a3cc8a4b7d3635ebd6dbd0f9845454b6e64f4fcd4f900c1254122ddfc
+Filename: debs/com.cm90.lsseconds_0.0.5_iphoneos-arm64e.deb
+Size: 23278
+MD5sum: 79eae0ef6050fe54c68862ec363dc198
+SHA1: ca483b5a63b51b08e1ccbaf2a3fd4165c1c72aca
+SHA256: 10cbd28dd55d289d4617a57c4b1e34387a75329f73a10bac2ef6b8494fad8c77
 Section: Tweaks
 Description: Show seconds on the lock-screen clock and status-bar time on supported iOS versions.
 Author: @CrazyMind90
@@ -58,16 +58,16 @@ Depiction: https://jangcuber.github.io/depictions/lsseconds/
 SileoDepiction: https://jangcuber.github.io/depictions/lsseconds/native.json
 
 Package: com.jangcuber.knockcontrol
-Version: 1.0.2-1+debug
+Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: jangcuber
-Installed-Size: 412
+Installed-Size: 352
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.jangcuber.knockcontrol_1.0.2-1+debug_iphoneos-arm64.deb
-Size: 19220
-MD5sum: 01f82caa91fcf0d8f65086028ec43e99
-SHA1: a38b071862765ccb5f05718d6d120bfa385897a2
-SHA256: f76c60d169a52dc4b7582b3b2374216bc8501e8e4fa45ab32c4f59de2319e4d0
+Filename: debs/com.jangcuber.knockcontrol_1.0.2_iphoneos-arm64.deb
+Size: 13218
+MD5sum: bc9789caca794d4761d21eaf5cae5604
+SHA1: 7bf070403989d4cb5f28041d91fc9e3bd533bf79
+SHA256: a02d098b694cc33aaba05ceed2a561e87e51f407fe323af37669ce6d8fa42e8c
 Section: Tweaks
 Description: Double tap to wake/sleep, and swipe to unlock enhancements.
 Author: jangcuber
