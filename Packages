@@ -282,45 +282,49 @@ Description: Pre-v2 KakaoTalk tweak for supported KakaoTalk builds through 26.10
 Author: KakaoTalk Customizer contributors
 Name: hidetalk
 
-Package: io.github.kakaotalkcustomizer
+Package: io.github.kakaotalkcustomizer.v2
 Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
 Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
 Depiction: https://jangcuber.github.io/depictions/hidetalk/
-SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json
-Version: 0.9.24~v2.0
-Architecture: iphoneos-arm64
-Maintainer: KakaoTalk Customizer contributors
-Installed-Size: 6288
-Depends: firmware (>= 16.0), mobilesubstrate
-Filename: debs/hidetalk_0.9.24~v2.0_iphoneos-arm64.deb
-Size: 975274
-MD5sum: 247e6267e1fdbf5d79ef130362745905
-SHA1: 5e7c330448aad71f09f81e0afec4785292b2a0d4
-SHA256: 3622cb8650b509ea5e5e73b8ad108b331c4ac8ac95a2265b0f2b57991ca69ed6
-Section: Tweaks
-Description: Modular UI customizations for KakaoTalk on iOS (KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2, 26.10.3).
-Author: KakaoTalk Customizer contributors
-Name: KakaoTalk Customizer
-
-Package: io.github.kakaotalkcustomizer
-Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
-Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
-Depiction: https://jangcuber.github.io/depictions/hidetalk/
-SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native.json
+SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native-v2.json
 Version: 0.9.24~v2.0
 Architecture: iphoneos-arm64e
 Maintainer: KakaoTalk Customizer contributors
 Installed-Size: 6288
 Depends: firmware (>= 16.0), mobilesubstrate
-Filename: debs/hidetalk_0.9.24~v2.0_iphoneos-arm64e.deb
-Size: 979728
-MD5sum: 0a7670569f75a2b7d2226ff8a6abdfaf
-SHA1: c3907d19e1f4932f2b7a332ef401c09a3da89e7d
-SHA256: e193a1d2281083e406e26d162a974f19d38791b93973c90779f270e60ad0200f
+Conflicts: io.github.kakaotalkcustomizer
+Replaces: io.github.kakaotalkcustomizer
+Filename: debs/hidetalk-v2_0.9.24~v2.0_iphoneos-arm64e.deb
+Size: 979744
+MD5sum: 863e898ac6fa89f399fe58c9abbf0813
+SHA1: fe04efb9a2378aedfd6adde2962249c23fdb0c8e
+SHA256: c1aa4882dcc0b7b4f83dd86310aaf70d9a19b73027a2614a9e158b2588aa9ecf
 Section: Tweaks
 Description: Modular UI customizations for KakaoTalk on iOS (KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2, 26.10.3).
 Author: KakaoTalk Customizer contributors
-Name: KakaoTalk Customizer
+Name: hidetalk v2
+
+Package: io.github.kakaotalkcustomizer.v2
+Icon: https://jangcuber.github.io/depictions/hidetalk/assets/icon.png
+Header: https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg
+Depiction: https://jangcuber.github.io/depictions/hidetalk/
+SileoDepiction: https://jangcuber.github.io/depictions/hidetalk/native-v2.json
+Version: 0.9.24~v2.0
+Architecture: iphoneos-arm64
+Maintainer: KakaoTalk Customizer contributors
+Installed-Size: 6288
+Depends: firmware (>= 16.0), mobilesubstrate
+Conflicts: io.github.kakaotalkcustomizer
+Replaces: io.github.kakaotalkcustomizer
+Filename: debs/hidetalk-v2_0.9.24~v2.0_iphoneos-arm64.deb
+Size: 975318
+MD5sum: 01a5d6afea1a968784ae099128de6446
+SHA1: 6c5bb7dffda0235c49c2db55004b7149e3aaa4e0
+SHA256: d1b25f88fb2ee30ff5fd1ad51b30b22e0af9ba015a2c4be2ea638b1c639b1354
+Section: Tweaks
+Description: Modular UI customizations for KakaoTalk on iOS (KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2, 26.10.3).
+Author: KakaoTalk Customizer contributors
+Name: hidetalk v2
 
 Package: net.sourceloc.pinanim
 Version: 3.0.1

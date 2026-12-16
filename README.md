@@ -47,13 +47,13 @@ The generator rebuilds the flat APT indexes. It intentionally omits
   Tested on iOS 16–18 and on iOS 26.6.2 and 27.1 in vPhone RootHide.
 
 - [hidetalk](https://jangcuber.github.io/depictions/hidetalk/) — choose a build
-  for your KakaoTalk version. Both releases use the same package identifier.
+  for your KakaoTalk version. Sileo lists hidetalk and hidetalk v2 separately. Install only one at a time.
   - **Legacy 0.10.2**, for supported KakaoTalk builds through 26.10.0.
     [Rootless](debs/hidetalk_0.10.2_iphoneos-arm64.deb) ·
     [RootHide](debs/hidetalk_0.10.2_iphoneos-arm64e.deb).
   - **V2 0.9.24~v2.0**, for KakaoTalk 25.11.3, 26.9.2, 26.10.1, 26.10.2,
-    and 26.10.3. [Rootless](debs/hidetalk_0.9.24~v2.0_iphoneos-arm64.deb) ·
-    [RootHide](debs/hidetalk_0.9.24~v2.0_iphoneos-arm64e.deb).
+    and 26.10.3. [Rootless](debs/hidetalk-v2_0.9.24~v2.0_iphoneos-arm64.deb) ·
+    [RootHide](debs/hidetalk-v2_0.9.24~v2.0_iphoneos-arm64e.deb).
 
 ## License
 

@@ -1,0 +1,68 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://jangcuber.github.io/depictions/hidetalk/assets/header.jpg",
+  "tintColor": "#AD7600",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "상세 정보",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "hidetalk v2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "hidetalk은 iOS 카카오톡의 광고·탭 표시와 채팅 관련 옵션을 설정할 수 있는 트윅입니다.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "주요 기능"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 주요 화면 광고 및 하단 탭 숨기기\n- 읽음 상태와 입력 중 표시 설정\n- 삭제된 메시지 보기와 수정 이력 표시",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "지원 버전"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "V2 0.9.24~v2.0",
+          "text": "카카오톡 25.11.3 · 26.9.2 · 26.10.1 · 26.10.2 · 26.10.3"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "탈옥 환경",
+          "text": "Rootless · RootHide"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sileo에서 hidetalk 또는 hidetalk v2를 검색하세요. 두 판은 동시에 설치할 수 없습니다. 이전에 버전 선택으로 v2를 설치했다면 기존 패키지를 제거한 뒤 hidetalk v2를 설치하세요. 카카오톡 26.10.0은 지원하지 않습니다.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "버전별 DEB 다운로드",
+          "action": "https://jangcuber.github.io/depictions/hidetalk/",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "변경 사항",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### V2 0.9.24~v2.0\n\n- 정확한 미읽음 수와 채팅 탭 배지 합계를 수정했습니다.\n\n### 0.10.2\n\n- 트윅 설정 첫 화면 위에 hidetalk 로고 배너를 추가했습니다.\n\n### 0.10.1\n\n- iOS 16에서 광고 숨기기가 켜진 상태로 카카오톡 실행 시 종료되는 문제를 수정했습니다.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
